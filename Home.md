@@ -10,6 +10,5 @@
 6. [Configuración de usuario](https://github.com/wyeworks/rails-workshop-2017-dia-2/wiki/2.6:-Configuraci%C3%B3n-de-usuario)
 7. [Mostrar la lista de boards que tenemos en Trello](https://github.com/wyeworks/rails-workshop-2017-dia-2/wiki/2.7:-Mostrar-la-lista-de-boards-que-tenemos-en-Trello)
 8. [Importar boards desde Trello](https://github.com/wyeworks/rails-workshop-2017-dia-2/wiki/2.8:-Importar-boards-desde-Trello)
-9. [Tests para la funcionalidad de importar desde Trello](https://github.com/wyeworks/rails-workshop-2017-dia-2/wiki/2.9:-Tests-para-la-funcionalidad-de-importar-desde-Trello)
 
 Para preguntas sobre los desafíos podemos comunicarnos a través de nuestro [team de slack](https://goo.gl/a1fWHN).
